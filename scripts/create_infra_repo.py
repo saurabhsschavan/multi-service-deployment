@@ -8,7 +8,7 @@ import subprocess
 # ==========================================
 GITLAB_URL = "https://gitlab.com" 
 GITLAB_TOKEN = os.environ.get('GITLAB_TOKEN') 
-GITLAB_GROUP = "rutujaf96" 
+GITLAB_GROUP = "saurabhsschavan" 
 
 def create_gitlab_repo(repo_name):
     print(f"Creating GitLab repo: {repo_name}...")
